@@ -1,0 +1,14 @@
+[
+  {
+    "name": "account1",
+    "api_key": "sk-or-v1-your-first-key"
+  },
+  {
+    "name": "account2",
+    "api_key": "sk-or-v1-your-second-key"
+  },
+  {
+    "name": "account3",
+    "api_key": "sk-or-v1-your-third-key"
+  }
+]

@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+.venv/
+
+# Data (large files, generated output)
+collected_data/
+test_data/
+data/datasets/
+
+# Environment (contains API keys)
+.env
+accounts.json
+
+# OS
+.DS_Store
+
+# uv
+uv.lock

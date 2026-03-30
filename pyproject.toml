@@ -1,0 +1,33 @@
+[project]
+name = "openrouter-batch-collector"
+version = "0.1.0"
+description = "Multi-account OpenRouter batch data collector using Open Agent SDK"
+readme = {text = "", content-type = "text/markdown"}
+requires-python = ">=3.11"
+dependencies = [
+    "httpx>=0.28.0",
+    "openai>=1.0.0",
+    "rich>=13.0.0",
+    "prompt-toolkit>=3.0.0",
+    "python-dotenv>=1.2.2",
+    "pandas>=2.0.0",
+    "numpy>=1.24.0",
+    "matplotlib>=3.7.0",
+    "seaborn>=0.12.0",
+    "scipy>=1.10.0",
+    "scikit-learn>=1.2.0",
+    "kaggle>=1.6.0",
+]
+
+[tool.uv]
+package = true
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/open_agent_sdk"]
+
+[project.scripts]
+open-agent = "open_agent_sdk.cli:main"
